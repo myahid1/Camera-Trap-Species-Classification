@@ -1,0 +1,14 @@
+              precision    recall  f1-score   support
+
+        bird       0.59      0.67      0.62        15
+         cat       0.75      0.60      0.67        15
+      coyote       0.58      0.47      0.52        15
+        deer       0.67      0.67      0.67        15
+      rabbit       0.50      0.53      0.52        15
+     raccoon       0.43      0.40      0.41        15
+      rodent       0.63      0.80      0.71        15
+       skunk       0.67      0.67      0.67        15
+
+    accuracy                           0.60       120
+   macro avg       0.60      0.60      0.60       120
+weighted avg       0.60      0.60      0.60       120
