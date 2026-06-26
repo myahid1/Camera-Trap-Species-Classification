@@ -105,11 +105,11 @@ Error analysis showed that mistakes often occurred when animals were blurry, par
 ```text
 Camera-Trap-Species-Classification/
 │
-├── data/                  # Dataset files, ignored by Git
-├── notebooks/             # EDA, training, evaluation, and error analysis
-├── src/                   # Data download, cropping, and split scripts
-├── outputs/               # Charts, predictions, and saved models
-├── report/                # Final project report
+├── data/                  
+├── notebooks/             
+├── src/                   
+├── outputs/               
+├── report/                
 ├── requirements.txt
 ├── .gitignore
 └── README.md
